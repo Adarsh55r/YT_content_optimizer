@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout Github') {
             steps {
                 echo 'Checking out code from GitHub...'
-                checkout scmGit(branches: [[name: '*/main']], extensions: [], userRemoteConfigs: [[credentialsId: 'github-token', url: 'https://github.com/data-guru0/EVOLVUE-YT-SEO-INSIGHTS-GEN.git']])
+                checkout scmGit(branches: [[name: '*/main']], extensions: [], userRemoteConfigs: [[credentialsId: 'GitHub-token', url: 'https://github.com/Adarsh55r/YT_content_optimizer.git']])
             }
         }
 
@@ -56,11 +56,11 @@ pipeline {
                         )
                     ]) {
                         sh '''
-                        git config user.name "data-guru0"
-                        git config user.email "gyrogodnon@gmail.com"
+                        git config user.name "Adarsh55r"
+                        git config user.email "adarshyadav55r@gmail.com"
                         git add manifests/deployment.yaml
                         git commit -m "Update image tag to ${IMAGE_TAG}" || echo "No changes to commit"
-                        git push https://${GIT_USER}:${GIT_PASS}@github.com/data-guru0/EVOLVUE-YT-SEO-INSIGHTS-GEN.git HEAD:main
+                        git push https://github.com/Adarsh55r/YT_content_optimizer.git HEAD:main
                         '''
 
                     }
