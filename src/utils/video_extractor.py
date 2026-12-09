@@ -33,7 +33,7 @@ class VideoExtractor:
             self.logger.error(f"Error extracting video ID: {str(e)}")
             raise CustomException(f"Error extracting video ID")
 
-    def get_youtube_video_metadata(self, video_id:str):
+    def get_youtube_metadata(self, video_id:str):
         try:
             self.logger.info(f"Fetching metadata")
             api_url = f"https://www.youtube.com/watch?v={video_id}"
