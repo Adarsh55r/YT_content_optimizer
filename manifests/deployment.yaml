@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: llmops-app
-          image: adarsh55r/yt_seo_optimizer:v8
+          image: adarsh55r/yt_seo_optimizer:v9
           ports:
             - containerPort: 8501
